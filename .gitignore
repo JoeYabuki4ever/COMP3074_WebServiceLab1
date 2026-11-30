@@ -1,0 +1,7 @@
+
+cat > .gitignore <<'EOF'
+.gradle/
+**/build/
+.idea/
+local.properties
+*.iml
